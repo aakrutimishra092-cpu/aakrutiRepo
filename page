@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <link rel="icon" type="image/x-icon" href="assests/fevicon.ico">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  
+    table,th,td{
+      border: 1px solid black;
+      border-collapse: collapse ;
+      border-radius: 10px;
+      padding: 5px 5px;
+      border-style: dotted;
+      border-color: rgb(48, 167, 48);
+    }
+    table{
+      left: 30%;
+      position: absolute;
+    }
+    th{
+      background-color: red;
+    }
+    td{
+      background-color: greenyellow;
+    }
+    
+  </style>
+</head>
+<body>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Mobile No.</th>
+    </tr>
+    <tr>
+      <td>Aakruti Mishra</td>
+      <td>aakrutimishra@gmail.com</td>
+      <td>586373892</td>
+    </tr>
+    <tr>
+      <td>Vanshita Mishra</td>
+      <td>vanshitamishra@gmail.com</td>
+      <td>2775840990</td>
+    </tr>
+  </table>
+
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/1a3bYSsvvEI?si=cTMWNEPclDT4oJY4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  
+</body>
+</html>
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  table{
+    border: 1px solid rgb(141, 39, 39);
+    border-collapse: collapse;
+    border-radius: 10px;
+    padding: 5px 5px;
+    border-style: dotted;
+    border-color: rgb(213, 163, 101);
+
+  }
+  table{
+   left: 40%;
+   position: absolute;
+
+  }
+  th{
+    background-color: rgb(128, 89, 165);
+
+  }
+  td{
+    background-color:brown ;
+  }
+  </style>
+</head>
+
+<body>
+  <table>
+    <tr>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Mobile no.</th>
+    </tr>
+    <tr>
+      <td>Aakruti Mishra</td>
+      <td>aakrutimishra@gmail.com</td>
+      <td>2837467838</td>
+    </tr>
+    <tr>
+      <td>vanshita Mishra</td>
+      <td>vanshitamishra@gmail.com</td>
+      <td>27329476121</td>
+    </tr>
+    <tr>
+      <td>nandu Mishra</td>
+      <td>nandumishragmail.com</td>
+      <td>847832642</td>
+    </tr>
+  </table>
+
+  <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3666.034755290653!2d77.37710960966827!3d23.241822308025597!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x397c430890ba4849%3A0x4f1eb58019e009cf!2sLake%20View%2C%20Bhopal!5e0!3m2!1sen!2sin!4v1766841334569!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  
+</body>
+</html>
