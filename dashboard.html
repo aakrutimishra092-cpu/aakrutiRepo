@@ -1,173 +1,477 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Criminal Networking Dashboard</title>
+    <title>Criminal Network Dashboard</title>
 
-    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="style.css">
+
 </head>
 
 <body>
 
-    <div class="dashboard">
+<div class="dashboard-container">
 
-        <!-- Sidebar -->
-        <aside class="sidebar">
+    <!-- ================= SIDEBAR ================= -->
 
-            <h2>Criminal<br>Networking</h2>
+    <aside class="sidebar">
 
-            <div class="menu active">Dashboard</div>
-            <div class="menu">Criminal Profiles</div>
-            <div class="menu">Network Analysis</div>
-            <div class="menu">Case Records</div>
-            <div class="menu">Reports</div>
-            <div class="menu">Alerts</div>
+        <div class="brand">
 
-            <button class="logout" onclick="logout()">Logout</button>
+            <div class="brand-logo">
+                CN
+            </div>
 
-        </aside>
+            <div class="brand-name">
+                <strong>Criminal</strong>
+                <strong>Networking</strong>
+            </div>
+
+        </div>
+
+        <div class="prototype-label">
+            DEMO PROTOTYPE
+        </div>
+
+        <div class="sidebar-menu active">
+            🏠 <span>Dashboard</span>
+        </div>
+
+        <div class="sidebar-menu">
+            👤 <span>Criminal Profiles</span>
+        </div>
+
+        <div class="sidebar-menu">
+            🕸️ <span>Network Analysis</span>
+        </div>
+
+        <div class="sidebar-menu">
+            📁 <span>Case Records</span>
+        </div>
+
+        <div class="sidebar-menu">
+            📊 <span>Reports</span>
+        </div>
+
+        <div class="sidebar-menu">
+            🔔 <span>Alerts</span>
+        </div>
+
+        <button class="logout-button" onclick="logout()">
+            Logout
+        </button>
+
+    </aside>
 
 
-        <!-- Main Content -->
-        <main class="main-content">
+    <!-- ================= MAIN CONTENT ================= -->
 
-            <div class="top-bar">
+    <main class="main-content">
 
-                <div>
-                    <h1>Dashboard</h1>
-                    <p>AI-Powered Criminal Network Analysis</p>
+
+        <!-- HEADER -->
+
+        <header class="dashboard-header">
+
+            <div>
+
+                <h1>Criminal Network Dashboard</h1>
+
+                <p>
+                    AI-powered analysis of criminal relationships
+                </p>
+
+            </div>
+
+            <div class="admin-box">
+                👤 Admin
+            </div>
+
+        </header>
+
+
+        <!-- ================= STATISTICS ================= -->
+
+        <section class="statistics">
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    👤
                 </div>
 
-                <div class="admin">
-                    👤 Admin
+                <h3>Total Criminals</h3>
+
+                <h2>1,248</h2>
+
+                <p>Registered profiles</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    🕸️
+                </div>
+
+                <h3>Active Networks</h3>
+
+                <h2>86</h2>
+
+                <p>Detected networks</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    ⚠️
+                </div>
+
+                <h3>High Risk</h3>
+
+                <h2>32</h2>
+
+                <p>High-risk profiles</p>
+
+            </div>
+
+
+            <div class="stat-card">
+
+                <div class="stat-icon">
+                    📁
+                </div>
+
+                <h3>Cases Analyzed</h3>
+
+                <h2>3,642</h2>
+
+                <p>Analyzed cases</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================= SEARCH + AI ================= -->
+
+        <section class="action-bar">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search criminal or network..."
+                oninput="searchNetwork()"
+            >
+
+            <button onclick="runAIAnalysis()">
+                🤖 Run AI Analysis
+            </button>
+
+        </section>
+
+
+        <!-- ================= GRAPH + DETAILS ================= -->
+
+        <section class="analysis-layout">
+
+
+            <!-- NETWORK GRAPH -->
+
+            <div class="network-card">
+
+                <div class="network-header">
+
+                    <div>
+
+                        <h2>🕸️ Criminal Network Analysis</h2>
+
+                        <p>
+                            Click any node to view relationship details
+                        </p>
+
+                    </div>
+
+                    <div class="legend">
+
+                        <span>
+                            <i class="legend-dot high"></i>
+                            High Risk
+                        </span>
+
+                        <span>
+                            <i class="legend-dot medium"></i>
+                            Associate
+                        </span>
+
+                        <span>
+                            <i class="legend-dot gang"></i>
+                            Gang
+                        </span>
+
+                        <span>
+                            <i class="legend-dot location"></i>
+                            Location
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GRAPH AREA -->
+
+                <div class="network-graph">
+
+
+                    <!-- CONNECTIONS -->
+
+                    <div class="connection connection-ab"></div>
+
+                    <div class="connection connection-ac"></div>
+
+                    <div class="connection connection-ad"></div>
+
+                    <div class="connection connection-ce"></div>
+
+                    <div class="connection connection-be"></div>
+
+                    <div class="connection connection-ag"></div>
+
+                    <div class="connection connection-eg"></div>
+
+                    <div class="connection connection-cl"></div>
+
+
+                    <!-- CENTRAL NODE -->
+
+                    <button
+                        class="network-node criminal-high central-node"
+                        data-name="Criminal A"
+                        onclick="showCriminal('A')"
+                    >
+                        👤
+                        <span>Criminal A</span>
+                    </button>
+
+
+                    <!-- OTHER CRIMINALS -->
+
+                    <button
+                        class="network-node criminal-medium node-b"
+                        data-name="Criminal B"
+                        onclick="showCriminal('B')"
+                    >
+                        👤
+                        <span>Criminal B</span>
+                    </button>
+
+
+                    <button
+                        class="network-node criminal-high node-c"
+                        data-name="Criminal C"
+                        onclick="showCriminal('C')"
+                    >
+                        👤
+                        <span>Criminal C</span>
+                    </button>
+
+
+                    <button
+                        class="network-node criminal-low node-d"
+                        data-name="Criminal D"
+                        onclick="showCriminal('D')"
+                    >
+                        👤
+                        <span>Criminal D</span>
+                    </button>
+
+
+                    <button
+                        class="network-node criminal-medium node-e"
+                        data-name="Criminal E"
+                        onclick="showCriminal('E')"
+                    >
+                        👤
+                        <span>Criminal E</span>
+                    </button>
+
+
+                    <!-- GANG -->
+
+                    <button
+                        class="network-node gang-node node-g"
+                        data-name="Gang X"
+                        onclick="showGang()"
+                    >
+                        👥
+                        <span>Gang X</span>
+                    </button>
+
+
+                    <!-- LOCATION -->
+
+                    <button
+                        class="network-node location-node node-l"
+                        data-name="Location"
+                        onclick="showLocation()"
+                    >
+                        📍
+                        <span>Location</span>
+                    </button>
+
                 </div>
 
             </div>
 
 
-            <!-- Statistics -->
-            <div class="cards">
+            <!-- DETAILS -->
 
-                <div class="card">
-                    <h3>Total Criminals</h3>
-                    <h2>1,248</h2>
-                    <p>Registered Profiles</p>
-                </div>
+            <div class="details-card" id="detailsPanel">
 
-                <div class="card">
-                    <h3>Active Networks</h3>
-                    <h2>86</h2>
-                    <p>Detected Networks</p>
-                </div>
+                <h2>👤 Entity Details</h2>
 
-                <div class="card">
-                    <h3>High Risk</h3>
-                    <h2>32</h2>
-                    <p>High Risk Individuals</p>
-                </div>
+                <div class="details-placeholder">
 
-                <div class="card">
-                    <h3>Cases Analyzed</h3>
-                    <h2>3,642</h2>
-                    <p>Successfully Analyzed</p>
-                </div>
-
-            </div>
-
-
-            <!-- Network Analysis -->
-            <div class="content-grid">
-
-                <div class="panel">
-
-                    <h2>Criminal Network Analysis</h2>
-
-                    <div class="network">
-
-                        <div class="person main-person">
-                            CRIMINAL A
-                        </div>
-
-                        <div class="line"></div>
-
-                        <div class="person">
-                            CRIMINAL B
-                        </div>
-
-                        <div class="person">
-                            CRIMINAL C
-                        </div>
-
-                        <div class="person">
-                            CRIMINAL D
-                        </div>
-
+                    <div class="big-icon">
+                        🕸️
                     </div>
 
-                </div>
+                    <h3>Select a network node</h3>
 
-
-                <!-- Recent Cases -->
-                <div class="panel">
-
-                    <h2>Recent Cases</h2>
-
-                    <div class="case">
-                        <b>Case #1024</b>
-                        <span>Under Investigation</span>
-                    </div>
-
-                    <div class="case">
-                        <b>Case #1023</b>
-                        <span>High Risk</span>
-                    </div>
-
-                    <div class="case">
-                        <b>Case #1022</b>
-                        <span>Analyzed</span>
-                    </div>
-
-                    <div class="case">
-                        <b>Case #1021</b>
-                        <span>Under Investigation</span>
-                    </div>
+                    <p>
+                        Click a criminal, gang or location
+                        on the graph to see its details.
+                    </p>
 
                 </div>
 
             </div>
 
+        </section>
 
-            <!-- AI Section -->
-            <div class="ai-box">
+
+        <!-- ================= BOTTOM SECTION ================= -->
+
+        <section class="bottom-layout">
+
+
+            <!-- RECENT CASES -->
+
+            <div class="cases-card">
+
+                <h2>📁 Recent Cases</h2>
+
+                <div class="case-row">
+
+                    <div>
+                        <strong>Case #1024</strong>
+                        <p>Network investigation</p>
+                    </div>
+
+                    <span class="status high-status">
+                        High Risk
+                    </span>
+
+                </div>
+
+
+                <div class="case-row">
+
+                    <div>
+                        <strong>Case #1023</strong>
+                        <p>Illegal association</p>
+                    </div>
+
+                    <span class="status investigation-status">
+                        Investigation
+                    </span>
+
+                </div>
+
+
+                <div class="case-row">
+
+                    <div>
+                        <strong>Case #1022</strong>
+                        <p>Financial connection</p>
+                    </div>
+
+                    <span class="status analyzed-status">
+                        Analyzed
+                    </span>
+
+                </div>
+
+
+                <div class="case-row">
+
+                    <div>
+                        <strong>Case #1021</strong>
+                        <p>Cross-network activity</p>
+                    </div>
+
+                    <span class="status investigation-status">
+                        Investigation
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- AI PANEL -->
+
+            <div class="ai-card" id="aiPanel">
 
                 <h2>🤖 AI Network Intelligence</h2>
 
                 <p>
-                    AI analysis has detected possible connections between
-                    multiple criminal profiles based on case records,
-                    communication patterns and known associations.
+                    Click <strong>Run AI Analysis</strong>
+                    to analyze the demonstration network.
                 </p>
 
-                <button onclick="alert('AI Network Analysis Started')">
-                    Run AI Analysis
-                </button>
+                <div class="ai-features">
+
+                    <div>
+                        🔍 Relationship Detection
+                    </div>
+
+                    <div>
+                        ⚠️ Risk Identification
+                    </div>
+
+                    <div>
+                        🧠 Network Pattern Analysis
+                    </div>
+
+                </div>
 
             </div>
 
-        </main>
-
-    </div>
+        </section>
 
 
-    <script>
+        <footer>
 
-        function logout() {
-            window.location.href = "index.html";
-        }
+            ⚠️ This dashboard uses simulated data for demonstration purposes.
 
-    </script>
+        </footer>
+
+    </main>
+
+</div>
+
+
+<script src="script.js"></script>
 
 </body>
 </html>
